@@ -25,4 +25,4 @@ This is a UI/design concept for a fictional product. It is not a working AR devi
 
 ## Author
 
-Abdallah Mohamed Ali — [@abdullahprocom](https://github.com/abdullahprocom)
+Abdallah Mohamed Ali — [@abdallah-eg](https://github.com/abdallah-eg)
