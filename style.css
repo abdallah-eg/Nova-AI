@@ -365,24 +365,23 @@ html.js [data-reveal].in { opacity: 1; transform: none; }
         height: min(48vh, 420px);
         margin-top: clamp(20px, 4vh, 34px);
     }
-    .hero-image::before { left: 24%; top: 26%; width: 30%; height: 18%; filter: blur(20px); }
+    .hero-image::before {
+        content: '';
+        position: absolute; z-index: 2;
+        left: 22%; top: 27%; width: 26%; height: 15%;
+        background: radial-gradient(closest-side, rgba(167, 139, 250, 0.55), rgba(139, 92, 246, 0.22) 55%, transparent 100%);
+        filter: blur(18px);
+        mix-blend-mode: screen;
+        opacity: 0.75;
+        pointer-events: none;
+    }
     .hero-image::after {
         background:
             radial-gradient(70% 60% at 45% 32%, rgba(139, 92, 246, 0.28), transparent 72%),
             linear-gradient(180deg, #08080a 0%, rgba(8, 8, 10, 0) 26%, rgba(8, 8, 10, 0.7) 100%);
     }
     .hero-meta { grid-column: 1 / 13; grid-row: 4; margin-top: 4px; }
-    .hero-image::before {
-    content: '';
-    position: absolute; z-index: 2;
-    left: 22%; top: 27%; width: 26%; height: 15%;
-    background: radial-gradient(closest-side, rgba(167, 139, 250, 0.55), rgba(139, 92, 246, 0.22) 55%, transparent 100%);
-    filter: blur(18px);
-    mix-blend-mode: screen;
-    opacity: 0.75;
-    pointer-events: none;
-}
-.hero-stamp { right: var(--pad); }
+    .hero-stamp { right: var(--pad); }
     .grid-marks { display: none; }
     .features-grid { grid-template-columns: 1fr; }
     .about-inner { grid-template-columns: 1fr; }
