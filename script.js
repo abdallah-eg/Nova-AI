@@ -20,7 +20,7 @@
     /* scroll-linked motion */
     var root = document.documentElement;
     var word = document.querySelector('.hero-word');
-    var img = document.querySelector('.hero-image img');
+    var imgs = document.querySelectorAll('.hero-image img, .hero-cutout');
     var band = document.querySelector('.band-track');
     var ticking = false;
 
@@ -32,7 +32,7 @@
         if (!reduce.matches) {
             var t = Math.min(y, 900);
             if (word) { word.style.transform = 'translate3d(' + (-t * 0.13).toFixed(1) + 'px,0,0)'; }
-            if (img) { img.style.transform = 'scale(' + (1 + (t / 900) * 0.09).toFixed(3) + ')'; }
+            imgs.forEach(function (el) { el.style.transform = 'scale(' + (1 + (t / 900) * 0.09).toFixed(3) + ')'; });
             if (band) { band.style.transform = 'translate3d(' + (-Math.min(y, 2600) * 0.16).toFixed(1) + 'px,0,0)'; }
         }
         ticking = false;
