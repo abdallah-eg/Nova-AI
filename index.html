@@ -5,94 +5,121 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nova AI | Next-Gen Smart Glasses</title>
     <meta name="description" content="Nova AI: The future of augmented reality. Experience a seamless connection between the digital and physical world.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome for icons -->
+    <script>document.documentElement.className += ' js';</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;700&family=Outfit:wght@200;300;400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
+    <div class="progress" aria-hidden="true"><span></span></div>
 
-    <nav class="navbar">
-        <div class="logo">
-            <i class="fa-solid fa-glasses"></i> Nova <span>AI</span>
-        </div>
-        <div class="nav-links">
-            <a href="#features">Features</a>
-            <a href="#about">About</a>
-            <a href="#" class="btn-secondary">Log In</a>
-        </div>
-    </nav>
+    <div class="page">
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">See the Unseen.<br><span class="gradient-text">Experience the Future.</span></h1>
-            <p class="hero-description">Nova AI integrates seamlessly with your reality. Transform your vision with high-definition holographic displays and intelligent real-time assistance.</p>
-            <div class="hero-cta">
-                <a href="#" class="btn-primary">Pre-order Now <i class="fa-solid fa-arrow-right"></i></a>
-                <a href="#features" class="btn-outline">Explore Features</a>
+        <nav class="navbar">
+            <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span> Nova <em>AI</em></a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#" class="nav-login">Log In</a>
+                <a href="#" class="nav-cta">Pre-order</a>
             </div>
-        </div>
-        <div class="hero-image">
-            <div class="image-wrapper glass-panel">
-                <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=1000&auto=format&fit=crop" alt="Nova AI Smart Glasses">
-            </div>
-        </div>
-    </header>
+        </nav>
 
-    <section id="features" class="features">
-        <h2 class="section-title">Beyond <span class="gradient-text">Reality</span></h2>
-        <div class="features-grid">
-            <div class="feature-card glass-panel">
-                <div class="icon-wrapper">
-                    <i class="fa-solid fa-language"></i>
+        <header class="hero" id="top">
+            <div class="grid-lines" aria-hidden="true"></div>
+            <div class="grid-marks" aria-hidden="true"></div>
+
+            <p class="hero-word" aria-hidden="true">NOVA</p>
+
+            <div class="hero-copy">
+                <h1 class="hero-title" data-reveal>See the Unseen.<br><span>Experience the Future.</span></h1>
+                <p class="hero-description" data-reveal style="--d:.08s">Nova AI integrates seamlessly with your reality. Transform your vision with high-definition holographic displays and intelligent real-time assistance.</p>
+                <div class="hero-cta" data-reveal style="--d:.16s">
+                    <a href="#" class="btn btn-accent">Pre-order Now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    <a href="#features" class="btn btn-ghost">Explore Features</a>
                 </div>
-                <h3>Real-time Translation</h3>
-                <p>Understand the world instantly. Nova AI translates over 50 languages directly into your field of view or audio.</p>
             </div>
-            <div class="feature-card glass-panel">
-                <div class="icon-wrapper">
-                    <i class="fa-solid fa-microchip"></i>
-                </div>
-                <h3>Neural Integration</h3>
-                <p>Powered by our quantum AI chip, providing context-aware information without you ever needing to ask.</p>
-            </div>
-            <div class="feature-card glass-panel">
-                <div class="icon-wrapper">
-                    <i class="fa-solid fa-vr-cardboard"></i>
-                </div>
-                <h3>Holographic 8K Display</h3>
-                <p>Crystal clear augmented reality overlays that blend perfectly with your physical environment.</p>
-            </div>
-        </div>
-    </section>
 
-    <section id="about" class="about">
-        <div class="about-content glass-panel">
-            <h2>The Problem We're <span class="gradient-text">Solving</span></h2>
-            <p>We spend too much time looking down at screens, disconnecting from the world around us. Nova AI brings the digital realm into your natural line of sight.</p>
-            <p>No more bent necks or missed moments. Stay informed, stay connected, and stay present in reality. We are redefining human-computer interaction.</p>
-            <ul class="about-list">
-                <li><i class="fa-solid fa-check text-gradient"></i> Hands-free navigation</li>
-                <li><i class="fa-solid fa-check text-gradient"></i> Reduced screen fatigue</li>
-                <li><i class="fa-solid fa-check text-gradient"></i> Immersive learning & work</li>
-            </ul>
-        </div>
-    </section>
+            <figure class="hero-image" data-reveal style="--d:.05s">
+                <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?q=80&w=1400&auto=format&fit=crop" alt="Nova AI Smart Glasses">
+                <span class="hero-stamp" aria-hidden="true">Nova AI &mdash; Pre-order open</span>
+            </figure>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="logo">
-                <i class="fa-solid fa-glasses"></i> Nova <span>AI</span>
-            </div>
-            <p>&copy; 2026 Nova AI Inc. All rights reserved.</p>
-            <div class="social-links">
-                <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-github"></i></a>
+            <dl class="hero-meta" data-reveal style="--d:.24s">
+                <div><dt>Display</dt><dd>Holographic 8K</dd></div>
+                <div><dt>Translation</dt><dd>50+ languages</dd></div>
+                <div><dt>Core</dt><dd>Quantum AI chip</dd></div>
+            </dl>
+        </header>
+
+        <div class="band" aria-hidden="true">
+            <div class="band-track">
+                <span>See the Unseen</span><i>&mdash;</i><span class="hollow">Experience the Future</span><i>&mdash;</i><span>Nova AI</span><i>&mdash;</i>
+                <span>See the Unseen</span><i>&mdash;</i><span class="hollow">Experience the Future</span><i>&mdash;</i><span>Nova AI</span><i>&mdash;</i>
             </div>
         </div>
-    </footer>
+
+        <section id="features" class="features">
+            <div class="grid-lines" aria-hidden="true"></div>
+            <div class="section-head">
+                <span class="eyebrow" data-reveal><i>02</i> Features</span>
+                <h2 class="section-title" data-reveal>Beyond <span class="accent">Reality</span></h2>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card" data-reveal>
+                    <span class="idx">01</span>
+                    <div class="icon-wrapper"><i class="fa-solid fa-language" aria-hidden="true"></i></div>
+                    <h3>Real-time Translation</h3>
+                    <p>Understand the world instantly. Nova AI translates over 50 languages directly into your field of view or audio.</p>
+                </article>
+                <article class="feature-card" data-reveal style="--d:.08s">
+                    <span class="idx">02</span>
+                    <div class="icon-wrapper"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+                    <h3>Neural Integration</h3>
+                    <p>Powered by our quantum AI chip, providing context-aware information without you ever needing to ask.</p>
+                </article>
+                <article class="feature-card" data-reveal style="--d:.16s">
+                    <span class="idx">03</span>
+                    <div class="icon-wrapper"><i class="fa-solid fa-vr-cardboard" aria-hidden="true"></i></div>
+                    <h3>Holographic 8K Display</h3>
+                    <p>Crystal clear augmented reality overlays that blend perfectly with your physical environment.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="grid-lines" aria-hidden="true"></div>
+            <div class="about-inner">
+                <div class="about-copy">
+                    <span class="eyebrow" data-reveal><i>03</i> Why</span>
+                    <h2 class="section-title" data-reveal>The Problem We're <span class="accent">Solving</span></h2>
+                    <p data-reveal style="--d:.06s">We spend too much time looking down at screens, disconnecting from the world around us. Nova AI brings the digital realm into your natural line of sight.</p>
+                    <p data-reveal style="--d:.12s">No more bent necks or missed moments. Stay informed, stay connected, and stay present in reality. We are redefining human-computer interaction.</p>
+                </div>
+                <ul class="about-list">
+                    <li data-reveal><i class="fa-solid fa-check" aria-hidden="true"></i> Hands-free navigation</li>
+                    <li data-reveal style="--d:.06s"><i class="fa-solid fa-check" aria-hidden="true"></i> Reduced screen fatigue</li>
+                    <li data-reveal style="--d:.12s"><i class="fa-solid fa-check" aria-hidden="true"></i> Immersive learning &amp; work</li>
+                </ul>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span> Nova <em>AI</em></a>
+                <p>&copy; 2026 Nova AI Inc. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
