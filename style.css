@@ -45,7 +45,8 @@ img { display: block; max-width: 100%; }
 /* the floating page card */
 .page {
     position: relative;
-    margin: clamp(6px, 1vw, 14px);
+    max-width: 1800px;
+    margin: clamp(6px, 1vw, 14px) auto;
     background:
         radial-gradient(120% 80% at 78% 0%, rgba(139, 92, 246, 0.13), transparent 60%),
         linear-gradient(180deg, #0a0a0f 0%, #07070a 45%, #050507 100%);
@@ -121,8 +122,10 @@ img { display: block; max-width: 100%; }
     position: relative; z-index: 1;
     font-family: var(--display);
     font-weight: 200;
-    font-size: clamp(96px, 21vw, 330px);
-    line-height: 0.8;
+    font-size: clamp(96px, 26vw, 468px);
+    line-height: 0.86;
+    padding-bottom: 0.14em;
+    margin-bottom: -0.14em;
     letter-spacing: -0.045em;
     white-space: nowrap;
     background: linear-gradient(96deg, #ffffff 0%, #f5f0ff 32%, #c6b1ff 62%, #8b5cf6 96%);
