@@ -31,29 +31,13 @@ body {
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
-/* scroll progress */
-.progress {
-    position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 200;
-    background: rgba(255, 255, 255, 0.05);
-}
-.progress span {
-    display: block; height: 100%; width: 100%;
-    transform: scaleX(var(--p, 0)); transform-origin: 0 50%;
-    background: var(--accent);
-}
-
 /* the floating page card */
 .page {
     position: relative;
-    max-width: 1800px;
-    margin: clamp(6px, 1vw, 14px) auto;
     background:
         radial-gradient(120% 80% at 78% 0%, rgba(139, 92, 246, 0.13), transparent 60%),
         linear-gradient(180deg, #0a0a0f 0%, #07070a 45%, #050507 100%);
-    border: 1px solid var(--line);
-    border-radius: clamp(14px, 1.6vw, 26px);
-    box-shadow: 0 40px 120px -60px rgba(139, 92, 246, 0.5);
-    overflow: hidden;
+    overflow-x: clip;
 }
 
 /* nav */
@@ -70,11 +54,6 @@ img { display: block; max-width: 100%; }
     font-weight: 500; font-size: 15px; letter-spacing: 0.01em;
 }
 .logo em { font-style: normal; color: var(--accent); }
-.logo-dot {
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 14px var(--accent-glow);
-}
 .nav-links { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); }
 .nav-links a {
     font-size: 11px; letter-spacing: 0.19em; text-transform: uppercase;
@@ -266,7 +245,8 @@ img { display: block; max-width: 100%; }
     background: #06060a;
 }
 .band-track {
-    display: flex; align-items: center; gap: clamp(16px, 2.2vw, 38px);
+    display: flex;
+    width: max-content;
     white-space: nowrap;
     font-family: var(--display);
     font-weight: 200;
@@ -274,6 +254,16 @@ img { display: block; max-width: 100%; }
     line-height: 1;
     letter-spacing: -0.03em;
     will-change: transform;
+    animation: band-scroll 60s linear infinite;
+}
+.band-group {
+    display: flex; align-items: center;
+    gap: clamp(16px, 2.2vw, 38px);
+    padding-right: clamp(16px, 2.2vw, 38px);
+}
+@keyframes band-scroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(-50%, 0, 0); }
 }
 .band-track .hollow {
     color: transparent;
@@ -427,4 +417,5 @@ html.js [data-reveal].in { opacity: 1; transform: none; }
     html { scroll-behavior: auto; }
     html.js [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
     .btn, .feature-card, .hero-image img, .hero-cutout, .hero-word, .band-track { transition: none !important; }
+    .band-track { animation: none !important; }
 }
