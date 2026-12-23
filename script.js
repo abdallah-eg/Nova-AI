@@ -20,7 +20,7 @@
     /* scroll-linked motion */
     var root = document.documentElement;
     var word = document.querySelector('.hero-word');
-    var imgs = document.querySelectorAll('.hero-image img, .hero-cutout');
+    var imgs = document.querySelectorAll('.hero-cutout');
     var ticking = false;
 
     function frame() {
